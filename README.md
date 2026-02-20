@@ -33,19 +33,6 @@ streamlit run app.py
 3. The app should open automatically in your browser.
 
 ---
-## File structure
-    .
-   .
-├── res/
-│   └── gender_submission.csv
-│   └── test.csv
-│   └── train.csv
-├── models/
-│   └── model_building.pkl
-│   └── titanic_full_pipeline.csv
-├── app.py
-└── requirements.txt
-└── Readme.txt
 
 Obvoiously this project is limited, real-life scenereos vary vastly and go way beyond the scope of this project.
 But still, it was fun making this, and I hope you find it as interesting.
