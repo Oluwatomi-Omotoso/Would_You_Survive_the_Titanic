@@ -1,0 +1,54 @@
+## Would you survive the Titanic? 
+
+Approximately 1500 people losst their lives to the titanic during her maiden voyage, but on the flip side 712 people survived.
+
+Let's take a hypothetical situation, and say you were on the titanic, would you have survived?
+
+This project is a Streamlit-based web application that predicts your chances of surviving the titanic using a couple of features i found most interesting.
+
+Live demo here: https://wouldyousurvivethetitanic-oluwatomiomotoso.streamlit.app/
+
+-------------------------------------------------
+
+## Requirements
+- Python 3.8+
+- Streamlit
+- Pandas
+- Joblib
+
+Install dependencies with:
+
+```bash
+pip install -r requirements.txt
+```
+
+------------------
+
+## How to Run
+1. Clone this project or download the code.
+2. Run the app with:
+```bash
+streamlit run app.py
+```
+3. The app should open automatically in your browser.
+
+---
+## File structure
+    .
+   .
+├── res/
+│   └── gender_submission.csv
+│   └── test.csv
+│   └── train.csv
+├── models/
+│   └── model_building.pkl
+│   └── titanic_full_pipeline.csv
+├── app.py
+└── requirements.txt
+└── Readme.txt
+
+Obvoiously this project is limited, real-life scenereos vary vastly and go way beyond the scope of this project.
+But still, it was fun making this, and I hope you find it as interesting.
+
+Cheers! 
+      
