@@ -43,4 +43,4 @@ P.S
 
 I made a slight (by slight I mean a whole-ahh revamp) adjustment to the project. And this time, it's a lot more interactive. Don't mind the graphics. I might have given Claude too much freedom on the design.
 
-You can find it here:
+You can find it here: https://are-you-surviving-the-titanic.streamlit.app/
