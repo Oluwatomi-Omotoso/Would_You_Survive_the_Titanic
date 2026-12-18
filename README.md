@@ -1,10 +1,10 @@
 ## Would you survive the Titanic? 
 
-Approximately 1500 people losst their lives to the titanic during her maiden voyage, but on the flip side 712 people survived.
+Approximately 1500 people lost their lives on the Titanic during her maiden voyage, but on the flip side, 712 people survived.
 
-Let's take a hypothetical situation, and say you were on the titanic, would you have survived?
+Let's take a hypothetical situation, and say you were on the Titanic; would you have survived?
 
-This project is a Streamlit-based web application that predicts your chances of surviving the titanic using a couple of features i found most interesting.
+This project is a Streamlit-based web application that predicts your chances of surviving the Titanic using a couple of features I found most interesting.
 
 Live demo here: https://wouldyousurvivethetitanic-oluwatomiomotoso.streamlit.app/
 
@@ -34,7 +34,7 @@ streamlit run app.py
 
 ---
 
-Obvoiously this project is limited, real-life scenereos vary vastly and go way beyond the scope of this project.
+Obviously, this project is limited; real-life scenarios vary vastly and go way beyond the scope of this project.
 But still, it was fun making this, and I hope you find it as interesting.
 
 Cheers! 
